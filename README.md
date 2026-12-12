@@ -2,6 +2,10 @@
 
 ## Petal Lantern · White shade
 
+![Original and 11.6-inch lamps with dimensions](petal-lantern/renders/11-6-dimensions.png)
+
+[View the render gallery, assembly sequence and size comparisons](petal-lantern/renders/)
+
 [Download the Bambu Studio project](https://github.com/bsidio/3d-printing/raw/refs/heads/main/petal-lantern/white-shade-h2c.3mf)
 
 This project contains the one-piece diffuser for the 11.6-inch-tall Petal Lantern. The shade measures approximately 249 mm across and 207.6 mm tall. Its folded top edge sits on the build plate.
