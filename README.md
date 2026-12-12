@@ -1,5 +1,15 @@
 # 3D printing
 
+## Bloom LED · Five smooth petals
+
+![Glowing five-petal lamp on an oak table](bloom-led/renders/bloom-led.png)
+
+[View from above](bloom-led/renders/bloom-overhead.png) · [View the rounded side profile](bloom-led/renders/bloom-profile.png)
+
+The top of each petal rolls into the hollow center in a continuous curve. The narrowest part of the opening measures 100 mm across. The shell rests directly on the table. An LED strip wraps around the hidden side of the inner wall, and the lead exits through a notch at the back.
+
+The model measures 241 × 248 × 117 mm in its print orientation. These Blender renders illustrate a translucent cream finish and a 300 × 10 mm strip. Filament, lighting and physical fit remain untested.
+
 ## Petal Lantern · White shade
 
 ![Original and 11.6-inch lamps with dimensions](petal-lantern/renders/11-6-dimensions.png)
